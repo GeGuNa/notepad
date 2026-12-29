@@ -1,0 +1,6 @@
+/home/nuko/notepadd/build/CMakeFiles/imgui_backend.dir
+/home/nuko/notepadd/build/CMakeFiles/rlimgui_backend.dir
+/home/nuko/notepadd/build/CMakeFiles/text_editor.dir
+/home/nuko/notepadd/build/CMakeFiles/notepadd.dir
+/home/nuko/notepadd/build/CMakeFiles/edit_cache.dir
+/home/nuko/notepadd/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+/usr/bin/ar qc librlimgui_backend.a CMakeFiles/rlimgui_backend.dir/third_party/rlImGui/rlImGui.cpp.o
+/usr/bin/ranlib librlimgui_backend.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libimgui_backend.a CMakeFiles/imgui_backend.dir/third_party/imgui/imgui.cpp.o CMakeFiles/imgui_backend.dir/third_party/imgui/imgui_draw.cpp.o CMakeFiles/imgui_backend.dir/third_party/imgui/imgui_tables.cpp.o CMakeFiles/imgui_backend.dir/third_party/imgui/imgui_widgets.cpp.o
+/usr/bin/ranlib libimgui_backend.a
